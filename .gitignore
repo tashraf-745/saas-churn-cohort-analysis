@@ -1,0 +1,9 @@
+# Generated data (reproducible by running scripts/generate_data.py)
+data/*.csv
+churn_features.csv
+
+# OS / editor noise
+.DS_Store
+*.swp
+__pycache__/
+*.pyc
